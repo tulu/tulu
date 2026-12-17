@@ -8,7 +8,6 @@ Welcome to my GitHub corner! 🚀 I'm a developer passionate about code, melodic
 ## 🎤 About Me
 
 - 🌍 Location: Montevideo, Uruguay.
-- 👨‍💻 Role: Chief Innovation Officer (CINO) at [Nilus](https://www.nilus.co/).
 - 💼 Co-founder and ex-CTO of [PedidosYa](https://www.pedidosya.com/).
 - 🎸 Vocalist in [Especiados](https://www.especiados.com/).
 - 🌱 Learning: Always exploring new technologies and programming languages.
